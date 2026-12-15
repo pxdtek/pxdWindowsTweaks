@@ -25,6 +25,7 @@
 - **Export and import** your selection as a small JSON file, then run it on the next PC with one click or with `--apply` (no window).
 - **Log** of everything changed and everything each tool printed, to copy or save.
 - **Never freezes:** every job runs in the background with a *Stop* button.
+- **Send feedback** from the sidebar: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system, whether it runs as administrator, and its settings) is included only if you leave it ticked, and you can read it first.
 - **pxd standard:** dark pxd title bar, remembers its window, one copy at a time, installed and kept up to date by **[pxd Toolkit](https://github.com/pxdtek/pxdToolkit)**.
 
 | Preferences | Install apps |
