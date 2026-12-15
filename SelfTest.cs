@@ -48,6 +48,8 @@ internal static class SelfTest
             OutputFilter();
             await Render();
             await Placement();
+            var feedback = Feedback.SelfTest(Dir!);
+            Check("Send feedback: window drawn, ticket sent to a stand-in desk", feedback.Ok, feedback.Detail);
             SingleInstanceCheck();
             await MigrationChecks();
             await UpdateChecks();
